@@ -1,2 +1,13 @@
-# Project-Zero-Reaction-CircmRNA
-Project Zero Reaction (CircmRNA) - High-efficiency co-transcriptional circular mRNA production pipeline using PIE design, m1Ψ substitution, and rigorous purification for long-duration, low-immunogenic therapeutics.
+# Project Zero Reaction (CircmRNA) - Abundance Ecosystem
+
+## Vision
+High-efficiency co-transcriptional circular mRNA production pipeline.
+
+Mirrored foundational digital twin and infrastructure from GAIA-Triad-Cycle1-2026.
+
+## Integration
+Bio-reclamation + GOTAC energy support.
+
+See GAIA-Triad for full stack.
+
+License: MIT
